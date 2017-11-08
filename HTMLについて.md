@@ -5,7 +5,9 @@
 - スタイル目的のIDセレクタは使用しないこと。
 - CLASSセレクタの命名規則においては、レイアウト要素については、接頭詞「l-」を使用する。また、ブロック要素に対してはBEM記法を用いること。
 
-参考例
+***
+
+## 参考例
 
 ~~~
 <div class="l-container">
@@ -21,6 +23,8 @@
   </footer>
 </div>
 ~~~	
+
+***
 
 ## BEM
 
@@ -70,3 +74,29 @@ Elementの階層が深くなるとその分セレクタ名称も長くなるた�
 | thumb      | コンテンツのサムネイル |
 | image      | サムネイル以外の画像要素 |
 | banner     | 主にリンクに使用される画像要素 |
+
+***
+
+## Pug
+
+- ファイル間で共通で使用するデータは、setting.jsonでまとめる。
+
+### Output directory
+- `./dist/`
+
+### Directory Structure
+
+```
+./src/pug
+├── inc
+│   ├── core
+│   │   ├── _base.pug
+│   │   ├── _config.pug
+│   │   └── _mixin.pug
+│   ├── layout
+│   │   ├── _footer.pug
+│   │   └── _header.pug
+│   └── module
+├── index.pug
+└── setting.json
+```
