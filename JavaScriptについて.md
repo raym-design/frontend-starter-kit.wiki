@@ -3,10 +3,10 @@
 
 ***
 
-## Output
+# Output
 - `./dist/js/build.js`
 
-## Directory Structure
+# Directory Structure
 ```
 ./src/js
 └── app.js
