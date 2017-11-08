@@ -1,5 +1,7 @@
-# Pug
 - ファイル間で共通で使用するデータは、setting.jsonでまとめる。
+
+## Output directory
+- `./dist/`
 
 ## Directory Structure
 
