@@ -2,6 +2,45 @@
 - IDセレクタを使用せず、CLASSセレクタを使用すること。
 - 「&」を含んだセレクタで指定する
 
+***
+
+# output
+- `dist/css/app.css`
+
+# Directory Structure
+
+```
+./src/scss
+├── app.scss
+├── foundation
+│   ├── _variables.scss
+│   ├── base
+│   │   ├── _default.scss
+│   │   └── _normalize.scss
+│   ├── functions
+│   │   ├── _font-size.scss
+│   │   └── _z-index.scss
+│   └── mixins
+│       ├── _clearfix.scss
+│       ├── _media-queries-only.scss
+│       ├── _media-queries.scss
+│       ├── _placeholder.scss
+│       ├── _responsive_iframe.scss
+│       ├── _sprite-image-replace.scss
+│       └── _sprite.scss
+├── layout
+│   ├── _container.scss
+│   ├── _footer.scss
+│   ├── _header.scss
+│   └── _sidebar.scss
+└── object
+    ├── component
+    ├── project
+    ├── utility
+    ├── vender-extensions
+    └── venderes
+```
+
 ## functions
 ```
 font-size: fz(13);
