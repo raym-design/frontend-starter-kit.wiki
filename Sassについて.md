@@ -41,7 +41,9 @@
     └── venderes
 ```
 
-## functions
+***
+
+# functions
 ```
 font-size: fz(13);
 ```
@@ -53,14 +55,14 @@ font-size: 1.3rem;
 
 ***
 
-## mixins
+# mixins
 
-### sprite
+## sprite
 
 1. src/img/sprite以下にpngファイルを配置する。
 2. ファイルの横、縦サイズは必ず偶数値にする。
 
-#### 通常使用
+### 通常使用
 spriteフォルダに配置した画像ファイル名を指定する
 
 ~~~~
