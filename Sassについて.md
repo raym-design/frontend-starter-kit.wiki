@@ -4,7 +4,7 @@
 
 ***
 
-# output
+# Output
 - `dist/css/app.css`
 
 # Directory Structure
