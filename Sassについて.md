@@ -18,7 +18,7 @@
 │   │   ├── _default.scss
 │   │   └── _normalize.scss
 │   ├── functions
-│   │   ├── _font-size.scss
+│   │   ├── _rem.scss
 │   │   └── _z-index.scss
 │   └── mixins
 │       ├── _clearfix.scss
@@ -45,13 +45,13 @@
 
 # functions
 ```
-font-size: fz(13);
+font-size: rem(13);
 ```
 
 ```
-font-size: 13px;
 font-size: 1.3rem;
 ```
+※gulp-pleeeaseでpxは自動出力される
 
 ***
 
